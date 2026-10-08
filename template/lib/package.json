@@ -8,7 +8,7 @@
     "scripts": {
         "build": "esbuild src/index.js --bundle --format=cjs --outfile=index.js --loader:.js=jsx --external:react --external:react-dom --external:@types/react --external:@types/react-dom",
 
-        "postinstall": "npx typesync",
+        "prepare": "npx typesync",
         "uninstall": "bash ./scripts/uninstall.sh",
         "reinstall": "bash ./scripts/reinstall.sh",
         "example-uninstall": "bash ./scripts/example-uninstall.sh",
